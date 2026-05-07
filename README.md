@@ -1,4 +1,21 @@
-# Discrete-Mathematics
-离散数学
+<div align="center">
 
-点击[这里](https://github.com/AIAADC/Resources-for-sophomore-in-AIA)，返回大二资源库。
+# 🧮 离散数学
+
+本仓为 AIAADC 大二课程资料仓，主要整理离散数学课件、复习资料与期末资料。  
+年级总入口见：[AIA 大二课程资源总仓](https://github.com/AIAADC/Resources-for-sophomore-in-AIA)
+
+</div>
+
+---
+
+## 资料内容
+
+- 命题逻辑、一阶逻辑、集合代数、二元关系、函数等章节资料
+- `AIA24年离散数学期末.pdf` 等复习资料
+
+## 使用建议
+
+1. 概念题要重视定义表述，证明题要重视逻辑链条。
+2. 图论、关系和逻辑部分建议分模块整理。
+3. 可从年级总仓进入本仓，也可直接在本仓按章节查资料。
